@@ -6,7 +6,7 @@
     <div class="row">
       <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
         <ul class="list-inline text-center footer-links">
-          {{ range .Site.Data.beautifulhugo.social.social_icons }}
+          {{ range hugo.Data.beautifulhugo.social.social_icons }}
             {{- if isset $.Site.Params.Author .id }}
               <li>
                 <a href="{{ printf .url (index $.Site.Params.Author .id) }}" title="{{ .title }}" aria-label="{{ .title }}">
