@@ -5,6 +5,126 @@ One research paper in about six minutes: what we tried, what happened, and what 
 
 **Subscribe:** <a href="podcast://kaikunze.de/audio/feed.xml">open in your podcast app</a>, or paste this address into any podcast app: `https://kaikunze.de/audio/feed.xml`
 
+## Would you hug a flying robot?
+
+<img src="/audio/art/xu2025cuddle-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+A silver, helium-filled robot swims through the room on two slow fins. Nobody asked the 24 visitors to touch it, but 22 did, and three gave it a hug. Four people avoided it at some point.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/xu2025cuddle.mp3"></audio>
+
+Mingyang Xu, Jiayi Shao, Yulan Ju, Ximing Shen, Qingyuan Gao, Weijen Chen, Qing Zhang, Yun Suen Pai, Giulia Barbareschi, Matthias Hoppe, Kouta Minamizawa and Kai Kunze. "Cuddle-Fish: Exploring a Soft Floating Robot with Flapping Wings for Physical Interactions." Augmented Humans 2025. [Paper](/papers/pdf/xu2025cuddle.pdf)
+
+## What if you could look behind you without turning around?
+
+<img src="/audio/art/shen2020visuomotor-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+A robotic neck on a helmet turns a camera twice as far as you turn your head. 14 people found targets around them in about a fifth less time. When six people also had to touch the targets, the advantage was gone, until their virtual hands moved twice as far as well.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/shen2020visuomotor.mp3"></audio>
+
+Lichao Shen, MHD Yamen Saraiji, Kai Kunze, Kouta Minamizawa and Roshan Lalintha Peiris. "Visuomotor Influence of Attached Robotic Neck Augmentation." SUI 2020. [Paper](/papers/pdf/shen2020visuomotor.pdf)
+
+## Can you be in four places at once, and serve the drinks?
+
+<img src="/audio/art/barbareschi2023both-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+In a café in Tokyo, disabled workers greet and serve customers through robots they control from home. In a one-hour test shift with 24 customers who had signed up for it, six of them each looked after their guests through several robots, from the door to the table. It took a lot of concentration, and all six said it could become part of the normal work.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/barbareschi2023both.mp3"></audio>
+
+Giulia Barbareschi, Midori Kawaguchi, Hiroaki Kato, Masato Nagahiro, Kazuaki Takeuchi, Yoshifumi Shiiba, Shunichi Kasahara, Kai Kunze and Kouta Minamizawa. "“I am both here and there” Parallel Control of Multiple Robotic Avatars by Disabled Workers in a Café." CHI 2023. [Paper](/papers/pdf/barbareschi2023both.pdf)
+
+## What if your umbrella lit up when you got excited?
+
+<img src="/audio/art/chen2023affective-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+An umbrella reads skin and pulse through its handle and glows red or blue to match. 21 people took it for walks on a rainy evening. When the light mirrored them, they felt more stirred up than under a dark umbrella, but there was no clear difference in how pleasant the walk felt.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/chen2023affective.mp3"></audio>
+
+Kanyu Chen, Jiawen Han, Holger Baldauf, Ziyue Wang, Dunya Chen, Akira Kato, Jamie A Ward and Kai Kunze. "Affective Umbrella – A Wearable System to Visualize Heart and Electrodermal Activity, towards Emotion Regulation through Somaesthetic Appreciation." AHs 2023. [Paper](/papers/pdf/chen2023affective.pdf)
+
+## Can your eyes give away what you're reading?
+
+<img src="/audio/art/kunze2013know-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+Eight people read a novel, a manga, a magazine, a newspaper and a textbook while glasses recorded their eye movements. From about a minute of that, a program that had never seen the reader picked the right kind 74% of the time. Fashion magazines gave it the most trouble.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/kunze2013know.mp3"></audio>
+
+Kai Kunze, Yuzuko Utsumi, Yuki Shiga, Koichi Kise and Andreas Bulling. "I know what you are reading: Recognition of Document Types Using Mobile Eye Tracking." ISWC 2013. [Paper](/papers/pdf/kunze2013know.pdf)
+
+## Could you fall asleep with a VR headset on your face?
+
+<img src="/audio/art/pai2021napwell-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+20 people tried to nap in a bright office. With nothing on, 8 of them fell asleep within the hour; with a VR headset it was 17. It made no clear difference whether the headset showed a favourite place or just the same office.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/pai2021napwell.mp3"></audio>
+
+Yun Suen Pai, Marsel L. Bait, Juyoung Lee, Jingjing Xu, Roshan L Peiris, Woontack Woo, Mark Billinghurst and Kai Kunze. "NapWell: An EOG-based Sleep Assistant Exploring the Effects of Virtual Reality on Sleep Onset." Virtual Reality 2021. [Paper](/papers/pdf/pai2021napwell.pdf)
+
+## Can a sensor on your neck tell whether you're any good at kung fu?
+
+<img src="/audio/art/heinz2006using-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+An expert and an amateur perform the same kung fu sequence with eight motion sensors strapped to their bodies. The amateur is Kai. In a series of turns, the expert's signal is steady and regular, while the amateur's is uneven and fades.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/heinz2006using.mp3"></audio>
+
+Ernst A. Heinz, Kai Kunze, Matthias Gruber, David Bannach and Paul Lukowicz. "Using Wearable Sensors for Real-time Recognition Tasks in Games of Martial Arts – An Initial Experiment." IEEE CIG 2006. [Paper](/papers/pdf/heinz2006using.pdf)
+
+## What can you do about your friend's smart speaker?
+
+<img src="/audio/art/marky2020don-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+42 people talked about smart homes, half of them as owners and half as guests or housemates. Most owners didn't think about privacy when they chose a place for their devices. Guests had ideas, from switching things off to staying away, and some simply didn't know what to do.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/marky2020don.mp3"></audio>
+
+Karola Marky, Alexandra Voit, Alina Stöver, Kai Kunze, Svenja Schröder and Max Mühlhäuser. "“I don’t know how to protect myself”: Understanding Privacy Perceptions Resulting from the Presence of Bystanders in Smart Environments." NordiCHI 2020. [Paper](/papers/pdf/marky2020don.pdf)
+
+## Can an audience that doesn't exist make a concert better?
+
+<img src="/audio/art/meng2025placebo-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+44 people heard a piano piece in virtual reality, surrounded by shapes that moved with the pulse and skin signals of a concert audience. Half of them were told what the shapes meant. In that group, a fake audience made of random numbers was rated more pleasant and more exciting than the real one.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/meng2025placebo.mp3"></audio>
+
+Xiaru Meng, Yulan Ju, Christopher Changmok Kim, Yan He, Giulia Barbareschi, Kouta Minamizawa, Kai Kunze and Matthias Hoppe. "A Placebo Concert: The Placebo Effect for Visualization of Physiological Audience Data during Experience Recreation in Virtual Reality." CHI 2025. [Paper](/papers/pdf/meng2025placebo.pdf)
+
+## Can an electric current make you smile?
+
+<img src="/audio/art/yen2017eyewear-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+Pads on the cheeks, an electric current, and the corners of your mouth should go up without you. 23 people tried it at a student competition: 8 got a proper smile in three strengths, 14 a twitch, and one nothing at all. Whether such a smile makes anyone happier is still an open question.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/yen2017eyewear.mp3"></audio>
+
+Lai Yen-Chin, YuanLing Feng, Kai Kunze, Junichi Shimizu and Takuro Nakao. "Eyewear to Make Me Smile: Can Electric Muscle Stimulation increase Happiness?" TEI 2017. [Paper](/papers/pdf/yen2017eyewear.pdf)
+
+## Would you feel less sick if you saw less?
+
+<img src="/audio/art/zhang2021tunnel-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+19 people rode a virtual roller coaster with glasses that can turn milky at the edges. Compared with an empty frame, concentrating was easier afterwards. Most other symptoms were milder on average, and for nausea the simple version that stayed milky did best, but those differences could still be chance.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/zhang2021tunnel.mp3"></audio>
+
+Qing Zhang, Hiroo Yamamura, Holger Baldauf, Dingding Zheng, Kanyu Chen, Junichi Yamaoka and Kai Kunze. "Tunnel Vision – Dynamic Peripheral Vision Blocking Glasses for Reducing Motion Sickness Symptoms." ISWC 2021. [Paper](/papers/pdf/zhang2021tunnel.pdf)
+
+## How do two people run together when only one of them can see the path?
+
+<img src="/audio/art/barbareschi2024speech-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+Six pairs of visually impaired runners and sighted guides, joined by a short rope, in a park in Tokyo. They talk about turns, cicadas and food, and the rope passes on more than they intend. Long stretches of silence came up only in the two pairs who had run together for years.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/barbareschi2024speech.mp3"></audio>
+
+Giulia Barbareschi, Tarika Kumar, Christopher Changmok Kim, George Chernyshov and Kai Kunze. "“Speech is Silver, Silence is Golden” Analyzing Micro-communication Strategies between Visually Impaired Runners and their Guides." CHI 2024. [Paper](/papers/pdf/barbareschi2024speech.pdf)
+
 ## Do we blink together when we talk?
 
 <img src="/audio/art/gupta2019blink-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
@@ -29,7 +149,7 @@ MHD Yamen Saraiji, Tomoya Sasaki, Kai Kunze, Kouta Minamizawa and Masahiko Inami
 
 <img src="/audio/art/kunze2013wordometer-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
 
-A step counter for reading: glasses that count the jump your eyes make at the end of each line. Over ten texts the count was off by 8.2 percent, about as good as a pedometer. Per text it was 14.5 percent, and the tables hold a lesson about very good averages.
+A step counter for reading: glasses that count the jump your eyes make at the end of each line. Over ten texts the count was off by 8.2 percent, about as good as a pedometer. For each text on its own, it was 14.5 percent.
 
 <audio controls preload="none" style="width:100%" src="/audio/mp3s/kunze2013wordometer.mp3"></audio>
 
@@ -79,7 +199,7 @@ Tobias Franke, Paul Lukowicz, Kai Kunze and David Bannach. "Can a Mobile Phone i
 
 <img src="/audio/art/goto2020accelerating-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
 
-Air-powered muscles move your forearms through a drum pattern, then you try it alone. Twelve beginners made fewer mistakes after the muscles than after a voice saying left and right. The gap was small, and we don’t know if it lasts.
+Air-powered muscles move your forearms through a drum pattern, then you try it alone. Twelve beginners made fewer mistakes after the muscles than after a voice saying left and right. The study covers one session, so we don’t know how long the effect lasts.
 
 <audio controls preload="none" style="width:100%" src="/audio/mp3s/goto2020accelerating.mp3"></audio>
 
