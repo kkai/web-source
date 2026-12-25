@@ -6,6 +6,150 @@ One research paper in about six minutes: what we tried, what happened, and what 
 
 **Subscribe:** <a href="podcast://kaikunze.de/audio/feed.xml">open in your podcast app</a>, or paste this address into any podcast app: `https://kaikunze.de/audio/feed.xml`
 
+## [Can a motion sensor tell where on your body it is?](/podcast/can-a-motion-sensor-tell-where-on-your-body-it-is/)
+
+<img src="/audio/art/kunze2005recognizing-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+Six people wore motion sensors on the wrist, head and chest and in a trouser pocket. From the way they walked, a program worked out which sensor was where: about 94% of the time second by second, and for all 124 stretches of walking when the seconds were put to a vote.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/kunze2005recognizing.mp3"></audio>
+
+Kai Kunze, Paul Lukowicz, Holger Junker and Gerhard Tröster. "Where am I: Recognizing On-Body Positions of Wearable Sensors." Location- and Context-Awareness 2005.
+
+[Transcript and chapters](/podcast/can-a-motion-sensor-tell-where-on-your-body-it-is/) | [Video](https://youtu.be/y4yKHsS9pJs) | [doi.org/10.1007/11426646_25](https://doi.org/10.1007/11426646_25) | [PDF](/papers/pdf/kunze2005recognizing.pdf)
+
+## [Can you walk through virtual reality with just your arms?](/podcast/can-you-walk-through-virtual-reality-with-just-your-arms/)
+
+<img src="/audio/art/pai2017armswing-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+18 people moved through a virtual world for 15 minutes by swinging their arms, and for 15 minutes by jogging on the spot. They collected about the same number of balls and it felt about equally real. The biggest rise in pulse was 24 beats a minute with the arms and 52 with jogging.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/pai2017armswing.mp3"></audio>
+
+Yun Suen Pai and Kai Kunze. "Armswing: Using Arm Swings for Accessible and Immersive Navigation in AR/VR Spaces." MUM 2017.
+
+[Transcript and chapters](/podcast/can-you-walk-through-virtual-reality-with-just-your-arms/) | [Video](https://youtu.be/qJemd9pDFtc) | [doi.org/10.1145/3152832.3152864](https://doi.org/10.1145/3152832.3152864) | [PDF](/papers/pdf/pai2017armswing.pdf)
+
+## [How do you stop people reading over your shoulder?](/podcast/how-do-you-stop-people-reading-over-your-shoulder/)
+
+<img src="/audio/art/ragozin2019private-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+A tablet with an eye tracker showed the real words only where the reader was looking. When the rest of the page was scrambled, people spying from the next seat found it much more frustrating and more effort. They still got a bit over 60% of the questions about the text right, against about three quarters with a normal page, and that difference could be chance.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/ragozin2019private.mp3"></audio>
+
+Kirill Ragozin, Yun Suen Pai, Olivier Augereau, Koichi Kise, Jochen Kerdels and Kai Kunze. "Private Reader: Using Eye Tracking to Improve Reading Privacy in Public Spaces." MobileHCI 2019.
+
+[Transcript and chapters](/podcast/how-do-you-stop-people-reading-over-your-shoulder/) | [Video](https://youtu.be/dM9p4qUBiiE) | [doi.org/10.1145/3338286.3340129](https://doi.org/10.1145/3338286.3340129) | [PDF](/papers/pdf/ragozin2019private.pdf)
+
+## [Can your glasses tell when you're tired?](/podcast/can-your-glasses-tell-when-youre-tired/)
+
+<img src="/audio/art/tag2019continuous-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+16 people wore glasses that record eye movements for two weeks of normal life, and did a short reaction test on a phone about every two hours. Reactions got slower as the day went on, and people tended to blink more often before a slow test. There was no clear link between their reactions and how sleepy they said they were.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/tag2019continuous.mp3"></audio>
+
+Benjamin Tag, Andrew W. Vargo, Aman Gupta, George Chernyshov, Kai Kunze and Tilman Dingler. "Continuous Alertness Assessments: Using EOG Glasses to Unobtrusively Monitor Fatigue Levels In-The-Wild." CHI 2019.
+
+[Transcript and chapters](/podcast/can-your-glasses-tell-when-youre-tired/) | [Video](https://youtu.be/u4PRIGn8UGM) | [doi.org/10.1145/3290605.3300694](https://doi.org/10.1145/3290605.3300694) | [PDF](/papers/pdf/tag2019continuous.pdf)
+
+## [Can an audience's heartbeat change a dance show?](/podcast/can-an-audiences-heartbeat-change-a-dance-show/)
+
+<img src="/audio/art/sugawa2021boiling-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+In three dance performances, wristbands picked up the heartbeat and the skin response of the audience and changed the pictures, the music and the lights on stage. More than nine in ten of those who answered the questionnaire enjoyed it, but four people couldn't tell how their own data changed the stage. Five singled out the scene with the plain graphs of everyone's signals.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/sugawa2021boiling.mp3"></audio>
+
+Moe Sugawa, Taichi Furukawa, George Chernyshov, Danny Hynds, Jiawen Han, Marcelo Padovani, Dingding Zheng, Karola Marky, Kai Kunze and Kouta Minamizawa. "Boiling Mind: Amplifying the Audience-Performer Connection through Sonification and Visualization of Heart and Electrodermal Activities." TEI 2021.
+
+[Transcript and chapters](/podcast/can-an-audiences-heartbeat-change-a-dance-show/) | [Video](https://youtu.be/b5mq7YJknoQ) | [doi.org/10.1145/3430524.3440653](https://doi.org/10.1145/3430524.3440653) | [PDF](/papers/pdf/sugawa2021boiling.pdf)
+
+## [Can a breathing device make your break more relaxing?](/podcast/can-a-breathing-device-make-your-break-more-relaxing/)
+
+<img src="/audio/art/kikuchi2025mindspace-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+22 people took two six-minute breaks, one of them with a soft arm on the chest that slowly fills with air and empties again. 20 of them said that it relaxed them, and their hearts beat a little slower than in the plain break, while their skin showed more signs of arousal. After the plain break people made more mistakes in the next task than before; after the break with the device they didn't.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/kikuchi2025mindspace.mp3"></audio>
+
+Misaki Kikuchi, Kanyu Chen, Rebecca Panskus, Dunya Chen, Keiko Okawa and Kai Kunze. "MindSpace: Improving Relaxation Break and Performance Using a Device Exterting Tactile Sensation of Life-like Breathing Movement with Squeeze-like Deep Touch Pressure on Users' Upper Chest Area." Mensch und Computer 2025.
+
+[Transcript and chapters](/podcast/can-a-breathing-device-make-your-break-more-relaxing/) | [Video](https://youtu.be/Te2TR7jGy4k) | [doi.org/10.1145/3743049.3743054](https://doi.org/10.1145/3743049.3743054) | [PDF](/papers/pdf/kikuchi2025mindspace.pdf)
+
+## [Can smart glasses show you the way without arrows?](/podcast/can-smart-glasses-show-you-the-way-without-arrows/)
+
+<img src="/audio/art/zhang2025beyond-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+10 people counted basketball passes in a video while their glasses told them directions. With small arrows, one of them got all eight directions right. With stripes moving at the edge of one eye's view, it was seven.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/zhang2025beyond.mp3"></audio>
+
+Qing Zhang, Junyu Chen, Yifei Huang, Jing Huang, Thad Starner, Kai Kunze and Jun Rekimoto. "Beyond Symbols: Motion Perception Cues Enhance Dual-Task Performance with Wearable Directional Guidance." ISWC 2025.
+
+[Transcript and chapters](/podcast/can-smart-glasses-show-you-the-way-without-arrows/) | [Video](https://youtu.be/aQQxY36aojQ) | [doi.org/10.1145/3715071.3750418](https://doi.org/10.1145/3715071.3750418) | [PDF](/papers/pdf/zhang2025beyond.pdf)
+
+## [Can you control a gadget by watching your own thumb?](/podcast/can-you-control-a-gadget-by-watching-your-own-thumb/)
+
+<img src="/audio/art/hansen2025bodypursuits-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+20 people drew lines, circles and squares in the air and followed their own thumb with their eyes. From the eyes alone, a program recognised lines and circles about three times out of four, but squares only about half the time. That isn't good enough for a product yet, and a smartwatch on the wrist did better.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/hansen2025bodypursuits.mp3"></audio>
+
+Anja Hansen, Sarah Makarem, Kai Kunze, Yexu Zhou, Michael Thomas Knierim, Christopher Clarke, Hans Gellersen, Michael Beigl and Tobias Röddiger. "BodyPursuits: Exploring Smooth Pursuit Gaze Interaction Based on Body Motion Targets." ETRA 2025.
+
+[Transcript and chapters](/podcast/can-you-control-a-gadget-by-watching-your-own-thumb/) | [Video](https://youtu.be/NSJLJz5N0D0) | [doi.org/10.1145/3715669.3723110](https://doi.org/10.1145/3715669.3723110) | [PDF](/papers/pdf/hansen2025bodypursuits.pdf)
+
+## [Is it too late to learn electronics at seventy?](/podcast/is-it-too-late-to-learn-electronics-at-seventy/)
+
+<img src="/audio/art/barbareschi2025sticking-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+14 women between 70 and 80 made New Year cards with working lights at a community centre in Japan. None of them had tried electronics before. Three days later, four of them ran the workshop for 15 children, with our team there to help, and taught it in their own way.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/barbareschi2025sticking.mp3"></audio>
+
+Giulia Barbareschi, Chihiro Sato, Seray Senyer, Michael Pan Junpeng, Jianrui Zhao, Dunya Chen, Kirsten Ellis and Kai Kunze. "Sticking With Electronics for Crafting Practices: An Inclusive Approach to Promote Making Literacy Among Older Adults." CHI 2025.
+
+[Transcript and chapters](/podcast/is-it-too-late-to-learn-electronics-at-seventy/) | [Video](https://youtu.be/K3FWp0Oe7RM) | [doi.org/10.1145/3706598.3714234](https://doi.org/10.1145/3706598.3714234) | [PDF](/papers/pdf/barbareschi2025sticking.pdf)
+
+## [Can you control smart glasses by rubbing your nose?](/podcast/can-you-control-smart-glasses-by-rubbing-your-nose/)
+
+<img src="/audio/art/lee2026validating-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+Smart glasses with electrodes in the nose pads recognised 88% of nose flicks, pushes and rubs while 9 people walked, ate, talked, watched a video or rode in a car. On average, a gesture was set off by mistake a little less than once an hour, and rubbing almost twice an hour. In a second study, 15 people rated how engaged their conversation partner seemed, and rubbing the nose made no clear difference compared with using a watch, a phone or the side of the glasses.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/lee2026validating.mp3"></audio>
+
+Juyoung Lee, Injung Lee, Hui-Shyong Yeo, Thad Starner, Kai Kunze and Woontack Woo. "Validating Hand-To-Nose Gestures for Smartglasses Across Everyday Scenarios and Social Contexts." Proceedings of the ACM on Human-Computer Interaction 2026.
+
+[Transcript and chapters](/podcast/can-you-control-smart-glasses-by-rubbing-your-nose/) | [Video](https://youtu.be/DGwXRL9s1BQ) | [doi.org/10.1145/3821707](https://doi.org/10.1145/3821707) | [PDF](/papers/pdf/lee2026validating.pdf)
+
+## [Can you learn to sing by watching your throat muscles?](/podcast/can-you-learn-to-sing-by-watching-your-throat-muscles/)
+
+<img src="/audio/art/chen2026sensing-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+12 karaoke singers practised for five minutes at a time with a live curve of a throat muscle, with an ultrasound picture of their vocal cords, or by listening only. After practising with the curve the muscle was less steady than before, although people felt more in control with it than with ultrasound. In another study, 15 trained teenage singers liked the curve but wanted to keep their coach as well.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/chen2026sensing.mp3"></audio>
+
+Kanyu Chen, Rebecca Panskus, Erwin Wu, Yichen Peng, Daichi Saito, Emiko Kamiyama, Ruiteng Li, Chen-Chieh Liao, Karola Marky, Kato Akira, Hideki Koike and Kai Kunze. "Sensing Your Vocals: Exploring the Activity of Vocal Cord Muscles for Pitch Assessment Using Electromyography and Ultrasonography." CHI 2026.
+
+[Transcript and chapters](/podcast/can-you-learn-to-sing-by-watching-your-throat-muscles/) | [Video](https://youtu.be/zHJXb3TR01Y) | [doi.org/10.1145/3772318.3790965](https://doi.org/10.1145/3772318.3790965) | [PDF](/papers/pdf/chen2026sensing.pdf)
+
+## [What does it feel like to need reading glasses?](/podcast/what-does-it-feel-like-to-need-reading-glasses/)
+
+<img src="/audio/art/zhang2026opticalaging-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
+
+19 people between 18 and 35 wore glasses that make you see as if you were in your forties, fifties or sixties. Without the effect they could typically hold text 13 cm away before it blurred; in the sixties setting it was 78 cm. After twenty minutes in the fifties setting they felt they understood ageing eyes much better, but the paper says such glasses can't replace talking to older people.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/zhang2026opticalaging.mp3"></audio>
+
+Qing Zhang, Zixiong Su, Yoshihito Kondoh, Kazunori Asada, Thad Starner, Kai Kunze, Yuta Itoh and Jun Rekimoto. "OpticalAging: Real-time Presbyopia Simulation for Inclusive Design via Tunable Lenses." Augmented Humans 2026.
+
+[Transcript and chapters](/podcast/what-does-it-feel-like-to-need-reading-glasses/) | [Video](https://youtu.be/a_nteRW-09E) | [doi.org/10.1145/3795011.3795035](https://doi.org/10.1145/3795011.3795035) | [PDF](/papers/pdf/zhang2026opticalaging.pdf)
+
 ## [Would you hug a flying robot?](/podcast/would-you-hug-a-flying-robot/)
 
 <img src="/audio/art/xu2025cuddle-wide.jpg" alt="" width="1200" height="675" loading="lazy" style="width:100%;height:auto">
