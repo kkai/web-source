@@ -1,0 +1,75 @@
+---
+title: "Can an audience's heartbeat change a dance show?"
+description: "Can the heartbeat of an audience change a dance performance? In three shows of Boiling Mind, wristbands picked up the heartbeat and the skin response of the spectators, and changed the pictures, the music and the lights on stage."
+date: 2026-12-25T05:27:00+00:00
+url: /podcast/can-an-audiences-heartbeat-change-a-dance-show/
+image: /audio/art/sugawa2021boiling-wide.jpg
+---
+<img src="/audio/art/sugawa2021boiling-wide.jpg" alt="Line drawing for the episode “Can an audience&#x27;s heartbeat change a dance show?”" width="1200" height="675" style="width:100%;height:auto">
+
+Can the heartbeat of an audience change a dance performance? In three shows of Boiling Mind, wristbands picked up the heartbeat and the skin response of the spectators, and changed the pictures, the music and the lights on stage.
+
+More than nine in ten of those who answered the questionnaire enjoyed it. Four people couldn't tell how their own data changed the stage, and five singled out the simplest scene, a wall with plain graphs of everyone's signals. The episode covers how the piece works, what the dancers made of it, and what is still missing between the audience and the stage.
+
+<audio controls preload="none" style="width:100%" src="/audio/mp3s/sugawa2021boiling.mp3"></audio>
+
+[Watch on YouTube](https://youtu.be/b5mq7YJknoQ) | [All episodes](/podcast/) | [MP3](/audio/mp3s/sugawa2021boiling.mp3)
+
+## The paper
+
+Moe Sugawa, Taichi Furukawa, George Chernyshov, Danny Hynds, Jiawen Han, Marcelo Padovani, Dingding Zheng, Karola Marky, Kai Kunze, Kouta Minamizawa. 2021. Boiling Mind: Amplifying the Audience-Performer Connection through Sonification and Visualization of Heart and Electrodermal Activities. Proceedings of the Fifteenth International Conference on Tangible, Embedded, and Embodied Interaction (TEI '21), pp. 1-10. ACM.\
+[doi.org/10.1145/3430524.3440653](https://doi.org/10.1145/3430524.3440653) | [PDF](/papers/pdf/sugawa2021boiling.pdf) | [BibTeX](/papers/bib/sugawa2021boiling.bib)
+
+## Chapters
+
+- 0:00 The question
+- 0:55 The invisible wall
+- 1:20 How the signals reach the stage
+- 2:12 Three shows, and your guess
+- 2:46 Results: the plain graphs
+- 3:34 What the audience thought
+- 3:54 What the dancers thought
+- 4:33 What the paper leaves open
+- 5:30 The paper and its authors
+
+## Transcript
+
+The narration is an AI copy of Kai Kunze's own voice. AI helped write the script from the full paper.
+
+Can an audience's heartbeat change a dance show? My name is Kai Kunze, I worked on the paper behind this question, and what you're hearing is an AI copy of my voice. It'll take about six minutes.
+
+You've got a ticket for an evening of contemporary dance. On your seat there's a form to read, and a black wristband. If you agree to take part, you put it on, and you slip two small sleeves over two of your fingers. From now on, the theatre can follow your heartbeat, and the tiny changes in how much your skin sweats.
+
+The lights go down. It starts with Ravel's Boléro. After a moment, the seven dancers walk into the audience, chat with people, and hand out their business cards. And on the wall of the stage, there are graphs, side by side, one for each person with a wristband. One of them is yours.
+
+When you sit in a theatre, it often feels as if there were an invisible wall in front of the stage. You may be on the edge of your seat, but the dancers can hardly know that. We wanted to show them, and let them work with it.
+
+So for about a year, a choreographer and a dance group worked together with sound and video designers and with researchers. They made a piece of one hour. It's called Boiling Mind.
+
+Here's how it works. The wristband sends your signals to a computer. From the small irregularities in your heartbeat, it works out a value for how stirred up you are. Red stands for excited, and blue for relaxed. When your skin reacts quickly, the pictures on the stage move faster.
+
+Each scene uses this in its own way. In one, everybody with a wristband becomes a glowing blob on the wall that changes its colour and its shape. In another, there's smoke, and it gets thicker when the audience is excited. The music changes as well, and so do some of the lamps. In one scene, a dancer picks out a single spectator and brings him on stage as Romeo. Then all the lights follow his heart. There's a line that goes with it: "If I see your mind, I will dance with it."
+
+The piece was shown three times, in March twenty twenty. Between about thirty and forty people wore a wristband at each show. Afterwards, everyone got a link to a questionnaire, and thirty-five people filled it in.
+
+So, what would you guess? They'd seen glowing blobs, clouds of smoke and big coloured waves, all of it driven by their own bodies. And they'd seen that plain wall of graphs at the beginning. Which of these did several people bring up afterwards, because they'd enjoyed it?
+
+The graphs. Five people mentioned that scene. They'd watched the curves jump, and at the same time, they'd seen somebody in the audience change their posture. They could tell what belonged together. When a dancer gave somebody a business card, the curve of that person often shot up, and the whole room could see it.
+
+We had thought that raw curves might not be the best thing to put on a stage. One lesson in the paper is to stay closer to the raw signal.
+
+It fits with a complaint we heard. Four people said that they couldn't recognise how their own data changed the stage. Two of them noticed no difference from an ordinary dance show. When forty people are mixed into one colour, it's hard to find yourself in it.
+
+That doesn't mean they had a bad evening. More than nine out of ten said that they'd enjoyed it, and about eight out of ten found it more engaging than other performances they'd been to. But when they were asked what had moved them, most named the dancing itself. Sound came second, and the pictures after that.
+
+And the dancers? They were enthusiastic, and they'd like to do it again. They did notice that the sound and the colours were different from one night to the next. One dancer saw several of the pictures turn blue, and began to move faster and with more force, to win the audience back. That's exactly the loop we'd hoped for. But four of the dancers also said they didn't really know how to answer the signals. They were busy with the story. They asked for more scenes where they could improvise, and for more practice. Beforehand, there had only been a couple of training sessions, with two or three people playing the audience.
+
+You should know what kind of paper this is. It describes how the piece was made, and what people said about it. We didn't put on the same show with the wristbands switched off, so nobody can say how much the signals added. The people who answered had chosen to go to a dance performance, and most of them go several times a year. The paper offers the recordings to other researchers, and leaves the analysis for later.
+
+We also say openly that the loop between the audience and the dancers isn't complete yet. One idea for next time is to let the audience play with the stage before the show, so that they feel they have more control over it. Another is that the floor could start to pound when the hearts beat faster.
+
+I'd remember the wall of graphs. If you ever build something that reacts to people, let them find themselves in it first. After that, you can still turn it into smoke.
+
+The paper behind all this is called "Boiling Mind: Amplifying the Audience-Performer Connection". The first author is Moe Sugawa, a dancer and researcher, who was also the artistic director. Nine of us are co-authors, at Keio University in Japan and the Technical University of Darmstadt. It came out in twenty twenty-one at a conference on Tangible, Embedded and Embodied Interaction, or TEI for short. You'll find the link in the notes. Thanks for listening.
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "PodcastEpisode", "@id": "https://kaikunze.de/podcast/can-an-audiences-heartbeat-change-a-dance-show/#episode", "url": "https://kaikunze.de/podcast/can-an-audiences-heartbeat-change-a-dance-show/", "name": "Can an audience's heartbeat change a dance show?", "description": "Can the heartbeat of an audience change a dance performance? In three shows of Boiling Mind, wristbands picked up the heartbeat and the skin response of the spectators, and changed the pictures, the music and the lights on stage.", "datePublished": "2026-12-25T05:27:00+00:00", "duration": "PT6M3S", "inLanguage": "en", "image": "https://kaikunze.de/audio/art/sugawa2021boiling.jpg", "author": {"@id": "https://kaikunze.de/#person"}, "partOfSeries": {"@type": "PodcastSeries", "name": "Read Me a Paper", "url": "https://kaikunze.de/podcast/", "webFeed": "https://kaikunze.de/audio/feed.xml"}, "associatedMedia": {"@type": "AudioObject", "contentUrl": "https://kaikunze.de/audio/mp3s/sugawa2021boiling.mp3", "encodingFormat": "audio/mpeg", "duration": "PT6M3S", "transcript": "Can an audience's heartbeat change a dance show? My name is Kai Kunze, I worked on the paper behind this question, and what you're hearing is an AI copy of my voice. It'll take about six minutes.\n\nYou've got a ticket for an evening of contemporary dance. On your seat there's a form to read, and a black wristband. If you agree to take part, you put it on, and you slip two small sleeves over two of your fingers. From now on, the theatre can follow your heartbeat, and the tiny changes in how much your skin sweats.\n\nThe lights go down. It starts with Ravel's Boléro. After a moment, the seven dancers walk into the audience, chat with people, and hand out their business cards. And on the wall of the stage, there are graphs, side by side, one for each person with a wristband. One of them is yours.\n\nWhen you sit in a theatre, it often feels as if there were an invisible wall in front of the stage. You may be on the edge of your seat, but the dancers can hardly know that. We wanted to show them, and let them work with it.\n\nSo for about a year, a choreographer and a dance group worked together with sound and video designers and with researchers. They made a piece of one hour. It's called Boiling Mind.\n\nHere's how it works. The wristband sends your signals to a computer. From the small irregularities in your heartbeat, it works out a value for how stirred up you are. Red stands for excited, and blue for relaxed. When your skin reacts quickly, the pictures on the stage move faster.\n\nEach scene uses this in its own way. In one, everybody with a wristband becomes a glowing blob on the wall that changes its colour and its shape. In another, there's smoke, and it gets thicker when the audience is excited. The music changes as well, and so do some of the lamps. In one scene, a dancer picks out a single spectator and brings him on stage as Romeo. Then all the lights follow his heart. There's a line that goes with it: \"If I see your mind, I will dance with it.\"\n\nThe piece was shown three times, in March twenty twenty. Between about thirty and forty people wore a wristband at each show. Afterwards, everyone got a link to a questionnaire, and thirty-five people filled it in.\n\nSo, what would you guess? They'd seen glowing blobs, clouds of smoke and big coloured waves, all of it driven by their own bodies. And they'd seen that plain wall of graphs at the beginning. Which of these did several people bring up afterwards, because they'd enjoyed it?\n\nThe graphs. Five people mentioned that scene. They'd watched the curves jump, and at the same time, they'd seen somebody in the audience change their posture. They could tell what belonged together. When a dancer gave somebody a business card, the curve of that person often shot up, and the whole room could see it.\n\nWe had thought that raw curves might not be the best thing to put on a stage. One lesson in the paper is to stay closer to the raw signal.\n\nIt fits with a complaint we heard. Four people said that they couldn't recognise how their own data changed the stage. Two of them noticed no difference from an ordinary dance show. When forty people are mixed into one colour, it's hard to find yourself in it.\n\nThat doesn't mean they had a bad evening. More than nine out of ten said that they'd enjoyed it, and about eight out of ten found it more engaging than other performances they'd been to. But when they were asked what had moved them, most named the dancing itself. Sound came second, and the pictures after that.\n\nAnd the dancers? They were enthusiastic, and they'd like to do it again. They did notice that the sound and the colours were different from one night to the next. One dancer saw several of the pictures turn blue, and began to move faster and with more force, to win the audience back. That's exactly the loop we'd hoped for. But four of the dancers also said they didn't really know how to answer the signals. They were busy with the story. They asked for more scenes where they could improvise, and for more practice. Beforehand, there had only been a couple of training sessions, with two or three people playing the audience.\n\nYou should know what kind of paper this is. It describes how the piece was made, and what people said about it. We didn't put on the same show with the wristbands switched off, so nobody can say how much the signals added. The people who answered had chosen to go to a dance performance, and most of them go several times a year. The paper offers the recordings to other researchers, and leaves the analysis for later.\n\nWe also say openly that the loop between the audience and the dancers isn't complete yet. One idea for next time is to let the audience play with the stage before the show, so that they feel they have more control over it. Another is that the floor could start to pound when the hearts beat faster.\n\nI'd remember the wall of graphs. If you ever build something that reacts to people, let them find themselves in it first. After that, you can still turn it into smoke.\n\nThe paper behind all this is called \"Boiling Mind: Amplifying the Audience-Performer Connection\". The first author is Moe Sugawa, a dancer and researcher, who was also the artistic director. Nine of us are co-authors, at Keio University in Japan and the Technical University of Darmstadt. It came out in twenty twenty-one at a conference on Tangible, Embedded and Embodied Interaction, or TEI for short. You'll find the link in the notes. Thanks for listening."}, "citation": {"@type": "ScholarlyArticle", "@id": "https://kaikunze.de/publications/#sugawa2021boiling", "name": "Boiling Mind: Amplifying the Audience-Performer Connection through Sonification and Visualization of Heart and Electrodermal Activities", "url": "https://doi.org/10.1145/3430524.3440653", "sameAs": "https://doi.org/10.1145/3430524.3440653"}, "sameAs": "https://youtu.be/b5mq7YJknoQ"}</script>
