@@ -24,7 +24,7 @@ Diese Website wird als statische Website bei GitHub Pages gehostet, einem Dienst
 
 ### 3. Eingebettete Inhalte Dritter
 
-Einige Beiträge binden Inhalte von Drittanbietern ein: Videos von YouTube (im erweiterten Datenschutzmodus über youtube-nocookie.com) und Vimeo, Folien von Speaker Deck, Aufzeichnungen von media.ccc.de sowie Audio von Podbean. Wenn Sie eine Seite mit einem solchen eingebetteten Inhalt aufrufen, baut Ihr Browser eine Verbindung zum jeweiligen Anbieter auf; dieser erhält dabei Ihre IP-Adresse und kann eigene Cookies setzen. Auf Seiten ohne eingebettete Inhalte findet keine solche Verbindung statt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (anschauliche Darstellung der Inhalte).
+Einige Beiträge binden Inhalte von Drittanbietern ein: Videos von YouTube (im erweiterten Datenschutzmodus über youtube-nocookie.com) und Vimeo, Folien von Speaker Deck sowie Aufzeichnungen von media.ccc.de. Wenn Sie eine Seite mit einem solchen eingebetteten Inhalt aufrufen, baut Ihr Browser eine Verbindung zum jeweiligen Anbieter auf; dieser erhält dabei Ihre IP-Adresse und kann eigene Cookies setzen. Einzelne Audiodateien liegen bei GitHub; eine Verbindung dorthin entsteht erst, wenn Sie die Wiedergabe starten. Auf Seiten ohne eingebettete Inhalte findet keine solche Verbindung statt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (anschauliche Darstellung der Inhalte).
 
 Die Schaltflächen zum Teilen von Beiträgen sind einfache Links. Daten werden erst übertragen, wenn Sie einen solchen Link anklicken.
 
@@ -57,7 +57,7 @@ This is a static website hosted on GitHub Pages, a service of GitHub, Inc., 88 C
 
 ### 3. Embedded third-party content
 
-Some posts embed third-party content: videos from YouTube (in privacy-enhanced mode via youtube-nocookie.com) and Vimeo, slides from Speaker Deck, recordings from media.ccc.de and audio from Podbean. When you open a page with such an embed, your browser connects to that provider, which receives your IP address and may set its own cookies. Pages without embeds make no such connection. The legal basis is Art. 6(1)(f) GDPR (presenting the content in a clear way).
+Some posts embed third-party content: videos from YouTube (in privacy-enhanced mode via youtube-nocookie.com) and Vimeo, slides from Speaker Deck and recordings from media.ccc.de. When you open a page with such an embed, your browser connects to that provider, which receives your IP address and may set its own cookies. Some audio files are hosted on GitHub; your browser connects there only when you start playback. Pages without embeds make no such connection. The legal basis is Art. 6(1)(f) GDPR (presenting the content in a clear way).
 
 The share buttons on posts are plain links. No data is transferred until you click one.
 
