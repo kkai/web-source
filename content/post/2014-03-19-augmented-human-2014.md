@@ -25,7 +25,7 @@ In the following, I'll show you just a couple of highlights. I'm sorry, I cannot
 As already the tag cloud suggested, augmenting sports was a hot topic at the conference.
 
 So just in case you want to play a round of Quidditch or Shaolin Soccer in the real world, we might have the tech for it. Rekimoto research about "Hover Ball". 
-This topic has also been picked up by the [New Scientist](http://www.newscientist.com/article/mg22129614.900-dronepowered-hoverball-could-spice-up-games.html).
+This topic has also been picked up by the [New Scientist](https://web.archive.org/web/20150420030202/http://www.newscientist.com/article/mg22129614.900-dronepowered-hoverball-could-spice-up-games.html).
 I also recommend to check out some work by Takuya Nojima Sensei (TAMA and PhotoelasticBall).
 
 The best paper award also went to a sports themed paper: "Around Me: A System for Providing Sports Player's Self-images with an Escort Robot". Nice!
