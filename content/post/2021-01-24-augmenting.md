@@ -24,7 +24,7 @@ to quantify these factors (e.g. fatigue, stress, alertness) in real-life scenari
 
 
 
-[Boiling Mind Website](http://boiling-mind.org/)
+[Boiling Mind Website](https://web.archive.org/web/20230307004953/http://boiling-mind.org/)
 
 [Boiling Mind 2019](https://www.youtube.com/watch?v=yhpbghXP60U)
 
@@ -41,8 +41,8 @@ Bellow are some of the papers mentioned in the talk (in reverse/random order :) 
 ***
 [_Boiling Mind: Amplifying the Audience-Performer Connection through Sonification and Visualization of Heart and Electrodermal Activities_](/papers/pdf/sugawa2021boiling.pdf). Sugawa, Moe and Furukawa, Taichi and Chernyshov, George and Hynds, Danny and Han, Jiawen and Padovani, Marcelo and Zheng, Dingding and Marky, Karola and Kunze, Kai and Minamizawa, Kouta. Proceedings of the Fifteenth International Conference on Tangible, Embedded, and Embodied Interaction. 2021. [Bibtex](/papers/bib/sugawa2021boiling.bib).
 
-Zhuoqi Fu, Jiawen Han, George Chernyshov, Moe Sugawa, Dingding Zheng,Danny Hynds, Taichi Furukawa, Marcelo Padovani, Kouta Minamizawa,Karola Marky, Jamie A Ward, and Kai Kunze. 2021. [Boiling Mind - A Dataset of Physiological Signals during an Exploratory Dance Performance](http://boiling-mind.org/papers/ahs2021boiling.pdf). In Proceedings of AugmentedHumans Conference (AHS’21).ACM, New York, NY, USA, 2021.
-[Prerpint Link](http://boiling-mind.org/papers/ahs2021boiling.pdf)
+Zhuoqi Fu, Jiawen Han, George Chernyshov, Moe Sugawa, Dingding Zheng,Danny Hynds, Taichi Furukawa, Marcelo Padovani, Kouta Minamizawa,Karola Marky, Jamie A Ward, and Kai Kunze. 2021. [Boiling Mind - A Dataset of Physiological Signals during an Exploratory Dance Performance](https://web.archive.org/web/20230307004953/http://boiling-mind.org/papers/ahs2021boiling.pdf). In Proceedings of AugmentedHumans Conference (AHS’21).ACM, New York, NY, USA, 2021.
+[Prerpint Link](https://web.archive.org/web/20230307004953/http://boiling-mind.org/papers/ahs2021boiling.pdf)
 
 ***
 [_Shape Memory Alloy Wire Actuators for Soft, Wearable Haptic Devices_](/papers/pdf/chernyshov2018shape.pdf). Chernyshov, George and Tag, Benjamin and Caremel, Cedric and Cao, Feier and Liu, Gemma and Kunze, Kai. Proceedings of the 2018 ACM International Symposium on Wearable Computers. 2018. [Bibtex](/papers/bib/chernyshov2018shape.bib).

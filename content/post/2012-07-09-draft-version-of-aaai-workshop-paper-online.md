@@ -8,7 +8,7 @@ title: Towards Dynamically Configurable Context Recognition Systems
 url: /2012/07/09/draft-version-of-aaai-workshop-paper-online/
 ---
 
-Here's a [draft version of my publication](/papers/pdf/kunze2012towards.pdf) for the [Activity Context Workshop](http://activitycontext.org/)
+Here's a [draft version of my publication](/papers/pdf/kunze2012towards.pdf) for the [Activity Context Workshop](https://web.archive.org/web/20120128082509/http://activitycontext.org/aaai11/)
 in Toronto. Bellow the abstract.
 
 Here's the link to the [source code for snsrlog for iPhone](https://github.com/kkai/snsrlog) (which I mentioned during my talk).

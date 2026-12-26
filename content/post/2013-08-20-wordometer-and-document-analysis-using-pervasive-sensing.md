@@ -6,7 +6,7 @@ title: Wordometer and Document Analysis using Pervasive Sensing
 url: /2013/08/20/wordometer-and-document-analysis-using-pervasive-sensing/
 ---
 
-![wordometer](/images/wordometer.png)
+![wordometer](/images/wordometer.jpg)
 
 In the last couple of months, I got more and more interested in learning, especially reading.
 Loving tech and sports, I got easily hooked on the Quantified Self movement (I own a Zeo Sleeping Coach and several step counters).

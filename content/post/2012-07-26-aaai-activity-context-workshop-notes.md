@@ -19,7 +19,7 @@ Very interesting work, I wonder how much better you can get introducing
 some more dynamic context recognition to the face recognition task.
 
 [Gail Murphy](http://www.cs.ubc.ca/~murphy/) gave the other keynote 
-[Task Context for Knowledge Workers (pdf)](http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5302/5557).
+[Task Context for Knowledge Workers (pdf)](https://web.archive.org/web/20150912084145/http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5302).
 She introduces context modelling for tasks in GTD scenarios.
 Also quite interesting, as completely complimentary to my work (no mobile
 clients, sensors etc.).
@@ -33,9 +33,9 @@ for activity recognition, an interesting approach trying to combine
   the opportunity dataset ;)
 
 Bostjan Kaluza shared the call for more standardized datasets in context recognition
-in his talk about [The Activity Recognition Repository (pdf)](http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5305/5555).
+in his talk about [The Activity Recognition Repository (pdf)](https://web.archive.org/web/20150912073314/http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5305).
 A very important endeavor, I already also discussed several times.
 I think a broad effort in the field is necessary.
 
-All the final papers are up on the [workshop website](http://activitycontext.org/final-papers/).
+All the final papers are up on the [workshop website](https://web.archive.org/web/20130102094213/http://activitycontext.org/2012/09/aaai12-workshop-summary-report/).
 
