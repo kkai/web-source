@@ -1,5 +1,5 @@
 baseURL = "https://kaikunze.de/"
-languageCode = "en-us"
+locale = "en-us"
 title = "Kai Kunze"
 theme = "beautifulhugo"
 enableRobotsTXT = true
@@ -94,11 +94,6 @@ pygmentsCodefencesGuessSyntax = true
     name = "papers"
     url = "publications/"
     weight = 3
-
-[[menu.main]]
-    name = "podcast"
-    url = "podcast/"
-    weight = 4
 
 [[menu.main]]
     name = "about"
